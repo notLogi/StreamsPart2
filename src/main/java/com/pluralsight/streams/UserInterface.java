@@ -17,8 +17,14 @@ public class UserInterface {
         for(Person personName : personList){
             if(personName.getFirstName().equalsIgnoreCase(firstOrLastName) || personName.getLastName().equalsIgnoreCase(firstOrLastName)){
                 newList.add(personName);
-                System.out.println("Person with the same name is: " + personName.getFirstName() + " " + personName.getLastName());
             }
+        }
+    }
+
+    public void namesMatched(){
+        if(newList.isEmpty()) return;
+        for(Person person : newList){
+            System.out.println("people with the matched names are: " + person.getFirstName() + " " + person.getLastName());
         }
     }
 

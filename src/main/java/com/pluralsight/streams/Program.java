@@ -7,7 +7,7 @@ public class Program {
     public static void main(String[] args) {
         List<Person> personList = new ArrayList<>();
         personList.add(new Person("Andy", "Lin", 24));
-        personList.add(new Person("Annie", "Pierre", 29));
+        personList.add(new Person("Donald", "Pierre", 29));
         personList.add(new Person("Vladimir", "Putin", 27));
         personList.add(new Person("Xi", "Jinping", 23));
         personList.add(new Person("Mao", "Zedong", 11));
@@ -20,5 +20,6 @@ public class Program {
         UI.searchName();
         UI.averageAge();
         UI.sortAge();
+        UI.namesMatched();
     }
 }
