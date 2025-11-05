@@ -19,7 +19,8 @@ public class Program {
         UserInterface UI = new UserInterface(personList);
         UI.searchName();
         UI.averageAge();
-        UI.sortAge();
+        UI.youngestPerson();
+        UI.oldestPerson();
         UI.namesMatched();
     }
 }
